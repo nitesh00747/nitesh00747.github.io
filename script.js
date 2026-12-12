@@ -6,7 +6,7 @@
     { group: 'Languages', items: ['TypeScript', 'JavaScript', 'C#'] },
     { group: 'AI in testing', items: ['MCP servers', 'Claude Code', 'Playwright test agents', 'AI agents'] },
     { group: 'Testing practice', items: ['Flaky test analysis', 'Test impact analysis', 'Test data management'] },
-    { group: 'CI and tooling', items: ['GitHub Actions', 'Azure DevOps', 'Node.js', 'Vite'] }
+    { group: 'CI and tooling', items: ['GitHub Actions', 'Azure DevOps', 'Node.js'] }
   ];
 
   const projects = [
