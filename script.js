@@ -41,14 +41,6 @@
       text: 'Describe a test in plain English. Agents check it is not already covered, plan it, write it with page objects and fixtures, and repair it when it breaks. A person approves every plan and reviews every pull request.',
       proof: ['3', 'browsers every test runs on, with no retries hiding flaky tests'],
       tags: ['Playwright test agents', 'Playwright', 'TypeScript', 'JavaScript', 'Page Object Model', 'AI agents', 'Claude Code', 'GitHub Actions']
-    },
-    {
-      name: 'Snake',
-      url: 'https://github.com/nitesh00747/snake-game',
-      meta: 'Browser game · 2026',
-      text: 'A small Snake game for the browser with keyboard and swipe controls. Built for fun.',
-      proof: null,
-      tags: ['TypeScript', 'Vite']
     }
   ];
 
